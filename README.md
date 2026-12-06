@@ -2,7 +2,7 @@
 
 I'm a software engineer in New Jersey. I finished my B.S. in Computer Science at NJIT in 2025.
 
-At Prawdzik Properties, a real estate company here in NJ, I was the main developer on the company websites and built its internal finance app by myself. That code is private, so most of what's below is personal and school work.
+At Prawdzik Properties, a home builder here in NJ, I'm the main developer on the company websites, and I built its internal finance app by myself. That code is private, so most of what's below is personal and school work.
 
 I write mostly TypeScript and Python, with Postgres or MySQL underneath.
 
