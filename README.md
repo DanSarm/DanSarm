@@ -40,3 +40,5 @@ I use AI coding tools every day, mostly Claude Code and Cursor. I plan the chang
 - **Web:** Next.js, React, Node.js, Express
 - **Data:** PostgreSQL, Prisma, Supabase, MySQL, MongoDB
 - **Infra:** Docker, Vercel, Heroku, Git
+
+[LinkedIn](https://www.linkedin.com/in/dsarm03/)
